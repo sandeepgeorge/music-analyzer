@@ -1,0 +1,19 @@
+# Music Analyzer - Required Python Packages
+
+# Audio analysis and processing
+librosa>=0.10.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Audio playback
+pygame>=2.5.0
+
+# Music theory and notation
+music21>=9.1.0
+
+# GUI (included with Python)
+# tkinter - comes with Python standard library
+
+# Optional: For better audio format support
+soundfile>=0.12.0
+audioread>=3.0.0
