@@ -37,7 +37,7 @@ A Python application that analyzes audio files and visualizes piano keys being p
    - **macOS**: `brew install lilypond`
    - **Linux**: `sudo apt-get install lilypond`
 
-## Usage
+## 🚀 Usage
 
 1. **Run the application**:
    ```bash
@@ -47,6 +47,7 @@ A Python application that analyzes audio files and visualizes piano keys being p
 2. **Load an audio file**:
    - Click "Load Audio File"
    - Select an audio file (MP3, WAV, FLAC, or OGG)
+   - **Try the included sample**: `samples/yanni.mp3`
    - Wait for the analysis to complete
 
 3. **Play and visualize**:
@@ -71,7 +72,7 @@ A Python application that analyzes audio files and visualizes piano keys being p
 - OGG
 - And other formats supported by librosa/soundfile
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 MusicAnalyzer/
@@ -80,8 +81,13 @@ MusicAnalyzer/
 ├── piano_visualizer.py       # Piano keyboard visualization
 ├── sheet_music_generator.py  # Sheet music generation
 ├── chord_detector.py         # Chord identification
+├── verify_notes.py           # Verification tool for debugging
 ├── requirements.txt          # Python dependencies
 ├── README.md                 # This file
+├── LICENSE                   # MIT License
+├── .gitignore               # Git ignore rules
+├── samples/                  # Sample audio files
+│   └── yanni.mp3            # Included demo track
 └── output/                   # Generated sheet music (created automatically)
 ```
 
